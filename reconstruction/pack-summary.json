@@ -1,0 +1,131 @@
+﻿{
+    "PackFormat":  3,
+    "Engine":  "4.5.1",
+    "PackFlags":  2,
+    "FileBase":  112,
+    "DirectoryOffset":  1989210368,
+    "EntryCount":  15891,
+    "EncryptedEntries":  0,
+    "Extensions":  [
+                       {
+                           "Name":  ".import",
+                           "Count":  3970
+                       },
+                       {
+                           "Name":  ".ctex",
+                           "Count":  3555
+                       },
+                       {
+                           "Name":  ".cs",
+                           "Count":  3441
+                       },
+                       {
+                           "Name":  ".tres",
+                           "Count":  2296
+                       },
+                       {
+                           "Name":  ".tscn",
+                           "Count":  1037
+                       },
+                       {
+                           "Name":  ".json",
+                           "Count":  741
+                       },
+                       {
+                           "Name":  ".spatlas",
+                           "Count":  170
+                       },
+                       {
+                           "Name":  ".spskel",
+                           "Count":  164
+                       },
+                       {
+                           "Name":  ".md",
+                           "Count":  129
+                       },
+                       {
+                           "Name":  ".gdshader",
+                           "Count":  100
+                       },
+                       {
+                           "Name":  ".remap",
+                           "Count":  56
+                       },
+                       {
+                           "Name":  ".gdc",
+                           "Count":  56
+                       },
+                       {
+                           "Name":  ".mp3str",
+                           "Count":  50
+                       },
+                       {
+                           "Name":  ".mp3",
+                           "Count":  50
+                       },
+                       {
+                           "Name":  ".fontdata",
+                           "Count":  20
+                       },
+                       {
+                           "Name":  ".tpsheet",
+                           "Count":  14
+                       },
+                       {
+                           "Name":  ".bank",
+                           "Count":  12
+                       },
+                       {
+                           "Name":  ".image",
+                           "Count":  7
+                       },
+                       {
+                           "Name":  ".gdshaderinc",
+                           "Count":  7
+                       },
+                       {
+                           "Name":  ".gdextension",
+                           "Count":  3
+                       },
+                       {
+                           "Name":  ".cfg",
+                           "Count":  2
+                       },
+                       {
+                           "Name":  ".sample",
+                           "Count":  2
+                       },
+                       {
+                           "Name":  ".wav",
+                           "Count":  2
+                       },
+                       {
+                           "Name":  ".bin",
+                           "Count":  1
+                       },
+                       {
+                           "Name":  ".binary",
+                           "Count":  1
+                       },
+                       {
+                           "Name":  ".scn",
+                           "Count":  1
+                       },
+                       {
+                           "Name":  ".dpitex",
+                           "Count":  1
+                       },
+                       {
+                           "Name":  ".dat",
+                           "Count":  1
+                       },
+                       {
+                           "Name":  ".ico",
+                           "Count":  1
+                       },
+                       {
+                           "Name":  ".png",
+                           "Count":  1
+                       }
+                   ]
+}

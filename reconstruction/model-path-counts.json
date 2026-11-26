@@ -1,0 +1,82 @@
+[
+    {
+        "Name":  "Cards",
+        "Count":  596
+    },
+    {
+        "Name":  "Relics",
+        "Count":  300
+    },
+    {
+        "Name":  "Powers",
+        "Count":  268
+    },
+    {
+        "Name":  "Monsters",
+        "Count":  121
+    },
+    {
+        "Name":  "Encounters",
+        "Count":  91
+    },
+    {
+        "Name":  "Events",
+        "Count":  68
+    },
+    {
+        "Name":  "Potions",
+        "Count":  65
+    },
+    {
+        "Name":  "Badges",
+        "Count":  29
+    },
+    {
+        "Name":  "Enchantments",
+        "Count":  23
+    },
+    {
+        "Name":  "Modifiers",
+        "Count":  17
+    },
+    {
+        "Name":  "CardPools",
+        "Count":  14
+    },
+    {
+        "Name":  "PotionPools",
+        "Count":  10
+    },
+    {
+        "Name":  "RelicPools",
+        "Count":  9
+    },
+    {
+        "Name":  "Achievements",
+        "Count":  9
+    },
+    {
+        "Name":  "Characters",
+        "Count":  8
+    },
+    {
+        "Name":  "Afflictions",
+        "Count":  7
+    },
+    {
+        "Name":  "Acts",
+        "Count":  5
+    },
+    {
+        "Name":  "Orbs",
+        "Count":  5
+    },
+    {
+        "Name":  "Exceptions",
+        "Count":  4
+    },
+    {
+        "Name":  "Singleton",
+        "Count":  1
+    }
+]
