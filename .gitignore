@@ -74,3 +74,20 @@ crashlytics-build.properties
 # Temporary auto-generated Android Assets
 /[Aa]ssets/[Ss]treamingAssets/aa.meta
 /[Aa]ssets/[Ss]treamingAssets/aa/*
+# Forgetful Rocky Unity project
+/forgetful rocky/[Ll]ibrary/
+/forgetful rocky/[Tt]emp/
+/forgetful rocky/[Oo]bj/
+/forgetful rocky/[Bb]uild/
+/forgetful rocky/[Bb]uilds/
+/forgetful rocky/[Ll]ogs/
+/forgetful rocky/[Uu]ser[Ss]ettings/
+/forgetful rocky/[Mm]emoryCaptures/
+/forgetful rocky/[Rr]ecordings/
+/forgetful rocky/[Aa]ssets/Plugins/Editor/JetBrains*
+/forgetful rocky/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/*/*.bin*
+/forgetful rocky/[Aa]ssets/[Ss]treamingAssets/aa.meta
+/forgetful rocky/[Aa]ssets/[Ss]treamingAssets/aa/*
+
+# Local reference game installation
+/original game/
